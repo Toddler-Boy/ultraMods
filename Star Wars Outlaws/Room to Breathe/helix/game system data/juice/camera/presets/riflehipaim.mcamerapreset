@@ -1,0 +1,17 @@
+include "helix/game system data/juice/camera/presets/hipaim.mcamerapreset"
+
+CameraPreset RifleHipAim < uid=1C021E9563FF57B1000718CF7BB4D8DF > : HipAim
+{
+	myMode HeavyWeaponHipAim
+	myFOV 60.0
+	myDistance 2.3
+	myInput < uid=1C021E956425378F0000093A47E78333 > : shoulderaim_camera_input
+	{
+		myDecelerationCurve "{ defaultLeftSlope = 0, defaultRightSlope = 0, defaultValue = 0, interpolator = 0, isRefinedSampling = true, keys2 = { inTangents = { -0 -0, -0.270235 -0.002532, }, outTangents = { 0.420993 0.814721, 0 0, }, properties = { 275, 1299, }, values = { 0 0, 1 1, }, }, numKeys = 2, }"
+		myAxisSynchedInputScaleCurve "{ numKeys = 2, interpolator = 0, defaultValue = 0, defaultLeftSlope = 0, keys = { properties = { -749, -749, }, values = { 0 0, 1 1, }, inTangents = { -0 -0, -0.279596 -0.8, }, outTangents = { 0.7 0.038516, 0 0, }, }, defaultRightSlope = 0, }"
+		myAxisSynchedInputRemapCurve "{ defaultLeftSlope = 0, defaultRightSlope = 0, defaultValue = 0, interpolator = 0, isRefinedSampling = true, keys2 = { inTangents = { 0 0, -30 -30, -5 0, }, outTangents = { 15 0, 30 30, 0 -0, }, properties = { 275, 2323, 1299, }, values = { 0 0, 45 45, 90 90, }, }, numKeys = 3, }"
+		myAxisSynchedAccelerationCurve "{ numKeys = 2, interpolator = 0, defaultValue = 0, defaultLeftSlope = 0, keys = { properties = { -749, -749, }, values = { 0 0, 1 1, }, inTangents = { -0 -0, -0.279596 -0.1, }, outTangents = { 0.5 0.0, 0 0, }, }, defaultRightSlope = 0, }"
+	}
+	myPivot 0.46;1.25;0.0
+}
+

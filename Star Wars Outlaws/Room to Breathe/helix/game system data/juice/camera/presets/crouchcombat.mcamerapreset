@@ -1,0 +1,17 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+include "helix/game system data/juice/camera/presets/crouch.mcamerapreset"
+include "helix/game system data/juice/camera/presets/default.mcamerapreset"
+include "helix/game system data/juice/camerainput/combat_camera_input.mcamerainput"
+include "helix/game system data/juice/camerainput/crouch_camera_input.mcamerainput"
+
+CameraPreset crouchCombat < uid=8E0EA530665078DC000000C9079D0CF0 > : crouch
+{
+	myFOV 70.0
+	myDistance 3.8
+	myInput < uid=8E0EA530665078DC000000CABE827BEF > : combat_camera_input
+	{
+	}
+	myPivot 0.4;1.35;0.0
+	myIsAimCamera TRUE
+}
+

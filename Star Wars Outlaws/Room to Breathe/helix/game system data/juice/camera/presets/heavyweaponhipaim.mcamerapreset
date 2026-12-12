@@ -1,0 +1,11 @@
+include "helix/game system data/juice/camera/presets/hipaim.mcamerapreset"
+
+CameraPreset HeavyWeaponHipAim < uid=A207755D62A9C91E00003F0022B79679 > : HipAim
+{
+	myMode HeavyWeaponHipAim
+	myDistance 2.5
+	myMinPitch -53.0
+	myMaxPitch 40.0
+	myPivot 0.48;1.4;0.0
+}
+

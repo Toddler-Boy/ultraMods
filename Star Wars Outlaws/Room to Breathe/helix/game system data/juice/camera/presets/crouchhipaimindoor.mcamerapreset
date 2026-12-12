@@ -1,0 +1,10 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+include "helix/game system data/juice/camera/presets/crouchhipaim.mcamerapreset"
+
+CameraPreset crouchHipAimIndoor < uid=B0ED92506284FC2E000031B63FEBF370 > : crouchHipAim
+{
+	myMode CrouchHipAimIndoor
+	myDistance 4.0
+	myIsIndoorCamera TRUE
+}
+

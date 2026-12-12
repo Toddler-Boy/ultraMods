@@ -1,0 +1,10 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+include "helix/game system data/juice/camera/presets/petmodeactive.mcamerapreset"
+
+CameraPreset PetModeActiveIndoor < uid=5348798C62152030000025270823C72F > : PetModeActive
+{
+	myMode PetModeActiveIndoor
+	myDistance 3.6
+	myIsIndoorCamera TRUE
+}
+

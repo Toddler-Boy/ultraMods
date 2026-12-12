@@ -1,0 +1,20 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+include "helix/game system data/juice/camerainput/default_camera_input.mcamerainput"
+
+CameraPreset default < uid=0B6B42D75E98822B000000147447FC60 >
+{
+	myMode Default
+	myFOV 75.0
+	myDistance 4.5
+	myInput < uid=B0ED925063FDD01B00002F12DC77992C > : default_camera_input
+	{
+	}
+	myPivot 0.25;1.55;0.0
+	myBlendPivotWithMirror FALSE
+	myLazinessValues
+	{
+		myUseLaziness FALSE
+	}
+	myAlignToSlope TRUE
+}
+

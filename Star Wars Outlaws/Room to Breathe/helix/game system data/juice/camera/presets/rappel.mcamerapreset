@@ -1,0 +1,26 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+include "helix/game system data/juice/camerainput/rappel_camera_input.mcamerainput"
+
+CameraPreset rappel < uid=B8A5D47362A2F48800005A9AC3383E8A >
+{
+	myMode Rappel
+	myFOV 75.0
+	myDistance 5.0
+	myMaxPitch 70.399994
+	myInput < uid=B0ED925063FDDCF50000303B86F1C93D > : rappel_camera_input
+	{
+	}
+	myPivot 0.3;0.5;0.0
+	myBlendPivotWithMirror FALSE
+	myCanRaiseWhenCloseToTarget FALSE
+	myOverrideCollisionAnchorY 1.0
+	myLazinessValues
+	{
+		myLazinessMode Radius
+		myMaxDistance 0.8;0.6
+		myOffset 0.0;0.0
+		mySpringConstant 100.0
+		myUseLaziness FALSE
+	}
+}
+

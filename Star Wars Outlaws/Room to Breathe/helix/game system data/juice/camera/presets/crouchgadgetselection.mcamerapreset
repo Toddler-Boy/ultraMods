@@ -1,0 +1,26 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+include "helix/game system data/juice/camera/presets/default.mcamerapreset"
+include "helix/game system data/juice/camerainput/crouch_camera_input.mcamerainput"
+
+CameraPreset crouchgadgetselection < uid=E259BC21660EA44900025EC01AC3EF44 > : default
+{
+	myMode Crouch
+	myFOV 75.0
+	myDistance 3.8
+	myDefaultPitch -3.5
+	myInput < uid=E259BC21660EA44900025EC142AC373C > : crouch_camera_input
+	{
+	}
+	myPivot 0.33;1.35;0.0
+	myBlendPivotWithMirror FALSE
+	myOverrideCollisionAnchorY 1.0
+	myLazinessValues
+	{
+		myLazinessMode Ellipse
+		myMaxDistance 0.4;0.8
+		myOffset 0.0;0.2
+		mySpringConstant 300.0
+		myUseLaziness FALSE
+	}
+}
+

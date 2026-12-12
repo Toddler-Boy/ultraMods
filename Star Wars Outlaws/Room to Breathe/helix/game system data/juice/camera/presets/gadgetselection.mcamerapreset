@@ -1,0 +1,10 @@
+include "helix/game system data/juice/camera/presets/default.mcamerapreset"
+include "helix/game system data/juice/camera/presets/shoulderaim.mcamerapreset"
+include "helix/game system data/juice/camerainput/default_camera_input.mcamerainput"
+include "helix/game system data/juice/camerainput/throwableaim_camera_input.mcamerainput"
+
+CameraPreset gadgetselection < uid=CC69B221651434F50003AC0DC0E38DBB > : default
+{
+	myDistance 4.1
+}
+

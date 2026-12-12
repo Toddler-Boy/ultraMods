@@ -1,0 +1,25 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+include "helix/game system data/juice/camerainput/climbing_camera_input.mcamerainput"
+
+CameraPreset climbing < uid=B0ED925061F415B20000344CBBF24ED4 >
+{
+	myMode Climbing
+	myFOV 75.0
+	myDistance 5.6
+	myInput < uid=B0ED925063FDDDB80000307B3F17F5F9 > : climbing_camera_input
+	{
+	}
+	myPivot 0.0;0.6;0.0
+	myBlendPivotWithMirror FALSE
+	myCanRaiseWhenCloseToTarget FALSE
+	myOverrideCollisionAnchorY 1.3
+	myLazinessValues
+	{
+		myLazinessMode Radius
+		myMaxDistance 0.8;0.6
+		myOffset 0.0;0.0
+		mySpringConstant 100.0
+		myUseLaziness FALSE
+	}
+}
+

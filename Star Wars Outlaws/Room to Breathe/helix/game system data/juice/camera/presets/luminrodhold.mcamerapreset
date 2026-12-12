@@ -1,0 +1,19 @@
+include "helix/game system data/juice/camera/presets/shoulderaim.mcamerapreset"
+include "helix/game system data/juice/camerainput/default_camera_input.mcamerainput"
+include "helix/game system data/juice/camerainput/throwableaim_camera_input.mcamerainput"
+
+CameraPreset LuminRodHold < uid=E259BC216626889600085ABE8BCFD1B3 > : ShoulderAimRight
+{
+	myMode ThrowableAim
+	myFOV 75.0
+	myDistance 4.5
+	myInput < uid=E259BC216626889600085ABFDA16BAE0 > : default_camera_input
+	{
+	}
+	myPivot 0.45;1.6;0.0
+	myCanRaiseWhenCloseToTarget TRUE
+	myIsAimCamera FALSE
+	myWantsToUseAimingFOV FALSE
+	myShouldOffsetCollisionAnchorX FALSE
+}
+

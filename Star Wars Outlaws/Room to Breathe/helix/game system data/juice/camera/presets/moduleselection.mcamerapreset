@@ -1,0 +1,36 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+include "helix/game system data/juice/camera/presets/shoulderaim.mcamerapreset"
+
+CameraPreset ModuleSelection < uid=B0ED92506409DF8F000010CF17A77136 > : ShoulderAimRight
+{
+	myFOV 70.0
+	myDistance 3.2
+	myInput < uid=7113C61165BA0AB5000102606EB4E9AC >
+	{
+		mySensitivityX
+		{
+			mySensitivityMultiplier 1.0
+			myCurve "{ numKeys = 2, interpolator = 0, defaultValue = 0, defaultLeftSlope = 0, keys = { properties = { -749, -749, }, values = { 0 0, 1 1, }, inTangents = { -0 -0, -0.279596 -0.769439, }, outTangents = { 0.594484 0.038516, 0 0, }, }, defaultRightSlope = 0, }"
+		}
+		mySensitivityY
+		{
+			mySensitivityMultiplier 1.0
+			myCurve "{ numKeys = 2, interpolator = 0, defaultValue = 0, defaultLeftSlope = 0, keys = { properties = { -749, -749, }, values = { 0 0, 1 1, }, inTangents = { -0 -0, -0.279596 -0.769439, }, outTangents = { 0.594484 0.038516, 0 0, }, }, defaultRightSlope = 0, }"
+		}
+		myMouseSensitivityMultiplier 1.0
+		myGyroAimSettings
+		{
+			myIsEnabled FALSE
+			myHorizontalInputRemapCurve "{ defaultLeftSlope = 0, defaultRightSlope = 0, defaultValue = 0, interpolator = 0, isRefinedSampling = true, keys2 = { inTangents = { -0 0, -0.019503921 -0.0063766981, -0.053516336 -0.10635515, -0.48672092 -0.010217309, }, outTangents = { 0.0099999998 0.0066666668, 0.17138323 0.056032792, 0.14340396 0.28499243, 0 0, }, properties = { 3275, 4371, 5395, 1299, }, values = { 0 0, 0.029999999 0.02, 0.29361349 0.40838698, 1 1, }, }, numKeys = 4, }"
+			myVerticalInputRemapCurve "{ defaultLeftSlope = 0, defaultRightSlope = 0, defaultValue = 0, interpolator = 0, isRefinedSampling = true, keys2 = { inTangents = { -0 0, -0.019503921 -0.0063766981, -0.053516336 -0.10635515, -0.48672092 -0.010217309, }, outTangents = { 0.0099999998 0.0066666668, 0.17138323 0.056032792, 0.14340396 0.28499243, 0 0, }, properties = { 3275, 4371, 5395, 1299, }, values = { 0 0, 0.029999999 0.02, 0.29361349 0.40838698, 1 1, }, }, numKeys = 4, }"
+			myDeveloperSensitivity 2.5
+			myPlayerSensitivityMultiplierCurve "{ defaultLeftSlope = 0, defaultRightSlope = 0, defaultValue = 0, interpolator = 0, isRefinedSampling = true, keys2 = { inTangents = { -0 -0, 0 -2.8710003, }, outTangents = { 1.0843303 1.6359609, 0 0, }, properties = { 6419, 7443, }, values = { 0 0.1, 1 10, }, }, numKeys = 2, }"
+			myPlayerSmoothingMultiplierRange 0.0;1.0
+			myPlayerHorizontalBoostRange 1.0;3.0
+			myMaxSpeed 7.0
+		}
+	}
+	myPivot 0.45;1.6;0.0
+	myWantsToUseAimingFOV FALSE
+}
+

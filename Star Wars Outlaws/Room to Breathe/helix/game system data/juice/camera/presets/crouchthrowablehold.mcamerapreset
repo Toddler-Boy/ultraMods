@@ -1,0 +1,26 @@
+include "helix/game system data/juice/camera/presets/shoulderaim.mcamerapreset"
+include "helix/game system data/juice/camerainput/throwableaim_camera_input.mcamerainput"
+
+CameraPreset crouchThrowableHold < uid=E259BC2165AFE7BA00019615A35AC55E > : ShoulderAimRight
+{
+	myMode ThrowableAim
+	myFOV 80.0
+	myDistance 4.9
+	myInput < uid=E259BC2165AFE7BA000196167B635FF3 > : throwableaim_camera_input
+	{
+		mySensitivityX
+		{
+			mySensitivityMultiplier 1.7
+			myCurve "{ numKeys = 2, interpolator = 0, defaultValue = 0, defaultLeftSlope = 0, keys = { properties = { -749, -749, }, values = { 0 0, 1 1, }, inTangents = { -0 -0, -0.279596 -0.769439, }, outTangents = { 0.594484 0.038516, 0 0, }, }, defaultRightSlope = 0, }"
+		}
+		mySensitivityY
+		{
+			mySensitivityMultiplier 1.7
+			myCurve "{ numKeys = 2, interpolator = 0, defaultValue = 0, defaultLeftSlope = 0, keys = { properties = { -749, -749, }, values = { 0 0, 1 1, }, inTangents = { -0 -0, -0.279596 -0.769439, }, outTangents = { 0.594484 0.038516, 0 0, }, }, defaultRightSlope = 0, }"
+		}
+	}
+	myPivot 0.38;1.4;0.0
+	myCanRaiseWhenCloseToTarget TRUE
+	myOverrideCollisionAnchorY 1.0
+}
+

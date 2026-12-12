@@ -1,0 +1,18 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+
+CameraPreset powerslide < uid=B0ED92506283915B00002FF445023E08 >
+{
+	myMode Powerslide
+	myFOV 85.0
+	myDistance 4.0
+	myMinPitch -30.0
+	myMaxPitch 15.0
+	myPivot 0.2;0.9;0.0
+	myCanRaiseWhenCloseToTarget FALSE
+	myLazinessValues
+	{
+		myUseLaziness FALSE
+	}
+	myIsAimCamera FALSE
+}
+

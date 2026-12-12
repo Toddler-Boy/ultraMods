@@ -1,0 +1,11 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+include "helix/game system data/juice/camera/presets/default.mcamerapreset"
+
+CameraPreset defaultIndoor < uid=0B6B42D76019D5CD0000002B92E60365 > : default
+{
+	myMode DefaultIndoor
+	myDistance 4.5
+	myPivot 0.25;1.55;0.0
+	myIsIndoorCamera TRUE
+}
+

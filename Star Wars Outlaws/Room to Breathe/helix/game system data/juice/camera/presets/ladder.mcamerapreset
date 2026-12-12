@@ -1,0 +1,10 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+
+CameraPreset ladder < uid=B0ED9250651423DE0001D2C06C9A53B5 >
+{
+	myFOV 80.0
+	myDistance 3.2
+	myPivot 0.2;0.8;0.0
+	myOverrideCollisionAnchorY 1.3
+}
+

@@ -1,0 +1,11 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+include "helix/game system data/juice/camera/presets/safezone.mcamerapreset"
+
+CameraPreset safezoneIndoor < uid=B0ED925061F3F09B0000345142539DCC > : safezone
+{
+	myMode SafezoneIndoor
+	myDistance 3.0
+	myPivot 0.2;1.45;0.0
+	myIsIndoorCamera TRUE
+}
+

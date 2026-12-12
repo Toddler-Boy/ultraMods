@@ -1,0 +1,16 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+include "helix/game system data/juice/camera/presets/defaultindoor.mcamerapreset"
+include "helix/game system data/juice/camerainput/combat_camera_input.mcamerainput"
+
+CameraPreset combatIndoor < uid=544DB9086042050F0000002F694CE0D5 > : defaultIndoor
+{
+	myMode CombatIndoor
+	myFOV 70.0
+	myDistance 3.8
+	myInput < uid=8E0EA5306670735500036A2672043E6B > : combat_camera_input
+	{
+	}
+	myPivot 0.4;1.55;0.0
+	myIsAimCamera TRUE
+}
+

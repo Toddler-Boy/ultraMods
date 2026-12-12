@@ -1,0 +1,11 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+include "helix/game system data/juice/camera/presets/moduleselection.mcamerapreset"
+
+CameraPreset crouchmoduleselection < uid=B0ED9250640A0BD100001102D16ED5BC > : ModuleSelection
+{
+	myFOV 75.0
+	myDistance 4.0
+	myPivot 0.42;1.3;0.0
+	myOverrideCollisionAnchorY 1.0
+}
+

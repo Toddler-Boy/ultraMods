@@ -1,0 +1,33 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+include "helix/game system data/juice/camera/presets/powerslide.mcamerapreset"
+include "helix/game system data/juice/camerainput/default_camera_input.mcamerainput"
+
+CameraPreset forcedslide < uid=3842910665E734E50003A069E8EF7C7F >
+{
+	myMode Powerslide
+	myFOV 85.0
+	myDistance 3.5
+	myMinPitch -60.0
+	myMaxPitch 0.0
+	myInput < uid=3842910665E73ACC00015D6D5CFE61D5 > : default_camera_input
+	{
+		mySensitivityX
+		{
+			mySensitivityMultiplier 1.0
+		}
+		mySensitivityY
+		{
+			mySensitivityMultiplier 0.67
+		}
+	}
+	myTargetBone ""
+	myPivot 0.2;1.1;0.0
+	myCanRaiseWhenCloseToTarget FALSE
+	myOverrideCollisionAnchorY 1.0
+	myLazinessValues
+	{
+		myUseLaziness FALSE
+	}
+	myIsAimCamera FALSE
+}
+

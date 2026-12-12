@@ -1,0 +1,22 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+include "helix/game system data/juice/camerainput/safezone_camera_input.mcamerainput"
+
+CameraPreset safezone < uid=B0ED925061F3A28900001B0C16607294 >
+{
+	myMode Safezone
+	myFOV 75.0
+	myDistance 3.0
+	myMinPitch -50.0
+	myMaxPitch 30.0
+	myDefaultPitch 0.0
+	myInput < uid=B0ED925063FDDCDD0000303A9822106B > : safezone_camera_input
+	{
+	}
+	myPivot 0.1;1.55;0.0
+	myBlendPivotWithMirror FALSE
+	myLazinessValues
+	{
+		myUseLaziness FALSE
+	}
+}
+

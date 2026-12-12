@@ -1,0 +1,12 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+include "helix/game system data/juice/camera/presets/safezone.mcamerapreset"
+
+CameraPreset TrailblazerInterior < uid=1C021E956426D0430000269485AAF58E > : safezone
+{
+	myMode SafezoneIndoor
+	myFOV 65.0
+	myDistance 3.0
+	myPivot 0.2;1.35;0.0
+	myIsIndoorCamera TRUE
+}
+

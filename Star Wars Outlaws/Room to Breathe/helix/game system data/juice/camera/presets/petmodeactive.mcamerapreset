@@ -1,0 +1,13 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+
+CameraPreset PetModeActive < uid=5348798C6215202700002526AAA84567 >
+{
+	myMode PetModeActive
+	myFOV 80.0
+	myDistance 3.6
+	myPivot 0.6;1.75;0.0
+	myBlendPivotWithMirror FALSE
+	myOverrideCollisionAnchorY 1.55
+	myIsAimCamera TRUE
+}
+

@@ -1,0 +1,23 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+include "helix/game system data/juice/camera/presets/crouch.mcamerapreset"
+
+CameraPreset crouchHipAim_concealed < uid=3842910665BD1480000814F0EE7276F4 > : crouch
+{
+	myMode CrouchHipAim
+	myFOV 65.0
+	myDistance 4.0
+	myPivot 0.3;1.55;0.0
+	myCanRaiseWhenCloseToTarget TRUE
+	myHeightDeviationData
+	{
+		myDampingRatio 1.0
+		myDampingRatioOffset 1.0
+		mySpringConstant 200.0
+		mySpringConstantOffset 200.0
+		myMaxDistance 0.1
+		myIsActive TRUE
+	}
+	myIsAimCamera TRUE
+	myAlignToSlope FALSE
+}
+

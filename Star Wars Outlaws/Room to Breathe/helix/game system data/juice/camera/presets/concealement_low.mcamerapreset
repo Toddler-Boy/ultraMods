@@ -1,0 +1,12 @@
+include "helix/game system data/fruit/camera/camera.fruit"
+include "helix/game system data/juice/camera/presets/default.mcamerapreset"
+
+CameraPreset Concealement_low < uid=1C021E956385D4270000E3CA125084EA > : default
+{
+	myMode Crouch
+	myFOV 77.0
+	myDistance 4.2
+	myPivot 0.33;1.75;0.0
+	myOverrideCollisionAnchorY 1.0
+}
+

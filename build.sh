@@ -19,6 +19,9 @@ for mod in "$BUILD_DIR"/mods/*/*/; do
     # A merge mod: Mod Manager's layout (package/) at the zip's root
     if [ -d "$mod/package" ]; then
         (cd "$mod" && rm -f "$name.zip" && 7z a -tzip -bso0 -bsp0 "$name.zip" ./package/* readme.txt LICENSE.txt)
+    # A data mod: its loose game files (helix/) at the zip's root, extracted into the game's folder
+    elif [ -d "$mod/helix" ]; then
+        (cd "$mod" && rm -f "$name.zip" && 7z a -tzip -bso0 -bsp0 "$name.zip" helix readme.txt LICENSE.txt)
     else
         (cd "$mod" && rm -f "$name.zip" && 7z a -tzip -bso0 -bsp0 "$name.zip" ./*.dll readme.txt LICENSE-MinHook.txt)
     fi
