@@ -1,7 +1,7 @@
 Room to Breathe for Star Wars Outlaws
 
 What the mod does
-Moves the camera back by 1 meter wherever you walk, run, sneak, fight or hold a gadget. Kay and the space around her stay
+Moves the camera back by about a third wherever you walk, run, sneak, fight or hold a gadget. Kay and the space around her stay
 in view, so the screen no longer feels cramped. Nothing else about the camera changes.
 
 - Every free-movement camera is 1.0 further back than the game's own: exploring, crouching, combat, hip aiming, melee,
