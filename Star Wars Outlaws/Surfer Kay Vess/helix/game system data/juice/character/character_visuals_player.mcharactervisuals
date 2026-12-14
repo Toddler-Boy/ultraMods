@@ -1,0 +1,82 @@
+include "helix/game system data/fruit/character/charactervisuals.fruit"
+
+CharacterVisuals character_visuals_player_kay < uid=83E36AE3618E25580000198B273F7A21 >
+{
+	myCharacterGraph "helix/graph objects/character/chr_body_2_gold_kay.mgraphobject"
+	myCharacterVisualsParts
+	{
+		GearGraphInfoList Head
+		{
+			GearGraphInfo Head_kay
+			{
+				myGearGraph "helix/graph objects/gear/chr_head_gold_kay.mgraphobject"
+			}
+		}
+		GearGraphInfoList Hair
+		{
+			GearGraphInfo hair_kay
+			{
+				myGearGraph "helix/graph objects/gear/chr_hair_0_gen_surfer_m.mgraphobject"
+				myGearMeshList
+				{
+					GearMesh chr_hair_0_gen_surfer_m[hairstrand_mesh]
+					{
+						myUID 66F57289652875A9000B48E0A1FEC161
+						myMaterialVariations
+						{
+							MaterialVariation mat_chr_hair_0_gen_human_black
+							{
+								myMaterial 66F57289652804650006E3AC762AD46E
+							}
+						}
+					}
+					GearMesh chr_hair_0_gen_surfer_m[haircap_mesh]
+					{
+						myUID 66F57289652875A9000B48E0A1FEC161
+						myMaterialVariations
+						{
+							MaterialVariation mat_chr_hair_0_gen_human_black
+							{
+								myMaterial 66F57289652804650006E3AC762AD46E
+							}
+						}
+					}
+				}
+			}
+		}
+		GearGraphInfoList Body
+		{
+			GearGraphInfo body_kay
+			{
+				myGearGraph "helix/graph objects/gear/chr_body_1_gold_kay_arms.mgraphobject"
+			}
+		}
+	}
+	myCharacterVisualLogicItems
+	{
+		file Hitbox "helix/graph objects/gear/chr_hitbox_player.mgraphobject"
+	}
+}
+
+CharacterVisuals character_visuals_pet < uid=83E36AE36192788300007871A58C1FAC >
+{
+	myCharacterGraph "helix/graph objects/character/pet_nix.mgraphobject"
+	myCharacterVisualsParts
+	{
+		GearGraphInfoList Body
+		{
+			GearGraphInfo 001
+			{
+				myGearGraph "helix/graph objects/gear/chr_body_1_gold_nix_001.mgraphobject"
+			}
+		}
+		GearGraphInfoList Head
+		{
+			GearGraphInfo 001
+			{
+				myGearGraph "helix/graph objects/gear/chr_head_1_gold_nix_001.mgraphobject"
+			}
+		}
+	}
+}
+
